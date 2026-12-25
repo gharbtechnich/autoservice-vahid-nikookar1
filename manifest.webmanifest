@@ -4,8 +4,8 @@
   "description": "جلوبندی، زیربندی و تنظیم زاویه چرخ",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f4f0e6",
-  "theme_color": "#12161a",
+  "background_color": "#f6f4ef",
+  "theme_color": "#0a0c0f",
   "lang": "fa",
   "dir": "rtl",
   "icons": [
